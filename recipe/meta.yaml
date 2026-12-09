@@ -1,16 +1,16 @@
 {% set name = "OpenMiChroM" %}
-{% set version = "1.1.1" %}
+{% set version = "2.0.0" %}
 
 package:
   name: "{{ name|lower }}"
   version: "{{ version }}"
 
 source:
-  url: "https://files.pythonhosted.org/packages/e9/b3/03e1da409c03cfa7e15313e9be84f566fa73c7a7f610fa2782ce899efc9b/openmichrom-1.1.1.tar.gz"
-  sha256: 21b6fa2d345adef1ec3253b5e7e4ce5388e85220acca04ab4472290a0d524ec8
+  url: "https://files.pythonhosted.org/packages/ec/42/e6ae1c9f2a836ba549fd4e289408b8ae1d8ae86ab4e41eb607fccaafe1b1/openmichrom-{{ version }}.tar.gz"
+  sha256: 6918f2ed76ba61a010708daaf9264231c27d504f18d59de9495b6ccfb068c950
 
 build:
-  number: 2
+  number: 0
   noarch: python
   entry_points:
     - CLINAME=OpenMiChroM._cli:main
